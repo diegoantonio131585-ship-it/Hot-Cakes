@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#5a2c22" />
+  <meta name="description" content="Conoce nuestro menú de hotcakes, descubre tus combinaciones favoritas y haz tu pedido por WhatsApp." />
+  <title>Hot Cakes | Un antojo que alegra tu día</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement-bar">
+    <span class="announcement-dot"></span>
+    <span>Un antojo dulce siempre es una buena idea</span>
+    <span class="announcement-sparkle">✦</span>
+  </div>
+
+  <header class="site-header" id="inicio">
+    <nav class="navbar container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Hot Cakes, inicio">
+        <span class="brand-mark" aria-hidden="true">🥞</span>
+        <span class="brand-copy"><strong>HOT CAKES</strong><small>hechos para disfrutar</small></span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#menu">Menú</a>
+        <a href="#galeria">Galería</a>
+        <a class="nav-cta" href="#contacto">Hacer pedido <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="hero-decor decor-one" aria-hidden="true">✳</div>
+      <div class="hero-decor decor-two" aria-hidden="true">✦</div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> UN MOMENTO DULCE PARA TI</p>
+          <h1>Pequeños antojos,<br /><em>grandes sonrisas.</em></h1>
+          <p class="hero-description">Hotcakes para disfrutar a tu manera. Elige tus favoritos, agrega tus toppings y convierte cualquier momento en algo especial.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#menu">Descubrir el menú <span>↓</span></a>
+            <a class="button button-text" href="#contacto">Quiero pedir <span>↗</span></a>
+          </div>
+          <div class="hero-notes">
+            <div class="note-icon">♡</div>
+            <p><strong>Tu antojo, a tu gusto</strong><br /><span>Conoce las opciones y elige tu combinación favorita.</span></p>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img src="https://images.unsplash.com/photo-1565299543923-37dd37887442?auto=format&fit=crop&w=1400&q=85" alt="Hotcakes esponjosos con fruta y jarabe" />
+          </div>
+          <div class="hero-sticker"><span>♡</span><strong>UN ANTOJO<br />DELICIOSO</strong><small>hecho para ti</small></div>
+          <div class="hero-caption"><span class="caption-line"></span><span>Un toque dulce en cada bocado</span></div>
+        </div>
+      </div>
+      <div class="hero-bottom-wave" aria-hidden="true"></div>
+    </section>
+
+    <section class="intro-section section-pad" id="nosotros">
+      <div class="container intro-grid">
+        <div class="intro-heading">
+          <p class="eyebrow"><span></span> BIENVENIDOS</p>
+          <h2>El sabor de un<br /><em>momento feliz.</em></h2>
+        </div>
+        <div class="intro-copy">
+          <p>Hay antojos que merecen disfrutarse sin prisa. Aquí puedes encontrar hotcakes y combinaciones dulces para compartir, consentirte o simplemente alegrar tu día.</p>
+          <a class="inline-link" href="#menu">Explora nuestras opciones <span>→</span></a>
+        </div>
+      </div>
+      <div class="container benefits-grid">
+        <article class="benefit-card">
+          <span class="benefit-icon">✦</span>
+          <h3>A tu manera</h3>
+          <p>Elige la combinación que más se te antoje y consulta las opciones disponibles.</p>
+        </article>
+        <article class="benefit-card">
+          <span class="benefit-icon">♡</span>
+          <h3>Para compartir</h3>
+          <p>Una opción dulce para disfrutar en compañía o regalarte un momento especial.</p>
+        </article>
+        <article class="benefit-card">
+          <span class="benefit-icon">☼</span>
+          <h3>Haz tu pedido fácil</h3>
+          <p>Escríbenos por WhatsApp para consultar precios, disponibilidad y pedidos.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-heading centered-heading">
+          <p class="eyebrow"><span></span> ALGO DELICIOSO TE ESPERA <span></span></p>
+          <h2>¿Qué se te <em>antoja hoy?</em></h2>
+          <p>Conoce algunas ideas para elegir tu próximo antojo. El menú y los precios se pueden personalizar con las opciones reales del negocio.</p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="menu-photo"><img src="https://media.timeout.com/images/105849009/1024/768/image.jpg" alt="Hotcakes con plátano, fresa y chocolate" loading="lazy" /><span class="menu-number">01</span></div>
+            <div class="menu-card-body"><div class="menu-title-row"><h3>Choco & fruta</h3><span class="menu-tag">Favorito</span></div><p>Hotcakes con una combinación de chocolate y fruta.</p><div class="menu-footer"><span class="menu-price">Consultar precio</span><button class="order-link" type="button" data-product="Choco & fruta">Pedir <span>↗</span></button></div></div>
+          </article>
+
+          <article class="menu-card featured-card">
+            <div class="menu-photo"><img src="assets/hotcakes-chocolate-platano.webp" alt="Hotcakes con chocolate y plátano" loading="lazy" /><span class="menu-number">02</span></div>
+            <div class="menu-card-body"><div class="menu-title-row"><h3>Dulce tentación</h3><span class="menu-tag">Especial</span></div><p>Una idea para quienes disfrutan los toppings dulces.</p><div class="menu-footer"><span class="menu-price">Consultar precio</span><button class="order-link" type="button" data-product="Dulce tentación">Pedir <span>↗</span></button></div></div>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-photo"><img src="https://www.joebrowns.co.uk/media/mgs_blog/p/strawberry-banana-chocolate.jpg" alt="Hotcakes con fresas, plátano y chocolate" loading="lazy" /><span class="menu-number">03</span></div>
+            <div class="menu-card-body"><div class="menu-title-row"><h3>Fresa & plátano</h3><span class="menu-tag">Frutal</span></div><p>Una combinación de fruta para darle un toque fresco a tu antojo.</p><div class="menu-footer"><span class="menu-price">Consultar precio</span><button class="order-link" type="button" data-product="Fresa & plátano">Pedir <span>↗</span></button></div></div>
+          </article>
+        </div>
+        <p class="menu-disclaimer">* Los nombres, combinaciones y precios mostrados son ejemplos de diseño. Se deben sustituir por el menú confirmado del negocio.</p>
+        <div class="menu-bottom-cta"><span>¿Tienes una combinación en mente?</span><a class="inline-link" href="#contacto">Cuéntanos tu antojo <span>→</span></a></div>
+      </div>
+    </section>
+
+    <section class="gallery-section section-pad" id="galeria">
+      <div class="container gallery-layout">
+        <div class="gallery-copy">
+          <p class="eyebrow"><span></span> UN ANTOJO EN CADA FOTO</p>
+          <h2>Se ven deliciosos.<br /><em>¡Imagínate probarlos!</em></h2>
+          <p>Esta galería es el espacio ideal para mostrar fotografías reales de tus hotcakes, toppings y presentaciones.</p>
+          <a class="button button-outline" href="#contacto">Quiero hacer un pedido <span>↗</span></a>
+        </div>
+        <div class="gallery-mosaic">
+          <figure class="gallery-large"><img src="https://images.unsplash.com/photo-1565299543923-37dd37887442?auto=format&fit=crop&w=1000&q=85" alt="Hotcakes con jarabe y frutos rojos" loading="lazy" /></figure>
+          <figure class="gallery-small"><img src="assets/hotcakes-chocolate-fresas.webp" alt="Hotcakes de chocolate con fresas" loading="lazy" /></figure>
+          <div class="gallery-note"><span>♡</span><strong>Un dulce<br />momento</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div class="contact-pattern" aria-hidden="true">✳　♡　✦　♡　✳</div>
+      <div class="container contact-content">
+        <p class="eyebrow light-eyebrow"><span></span> TU PRÓXIMO ANTOJO COMIENZA AQUÍ</p>
+        <h2>¿Se te antojaron?</h2>
+        <p>Escríbenos para consultar el menú, precios y disponibilidad. ¡Será un gusto atenderte!</p>
+        <button class="button button-light" type="button" id="contactWhatsapp">Pedir por WhatsApp <span>↗</span></button>
+        <small>Atención y pedidos directamente por mensaje.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#inicio">
+        <span class="brand-mark" aria-hidden="true">🥞</span>
+        <span class="brand-copy"><strong>HOT CAKES</strong><small>hechos para disfrutar</small></span>
+      </a>
+      <p>Un antojo dulce siempre es una buena idea.</p>
+      <a class="footer-top" href="#inicio">Volver arriba ↑</a>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Hot Cakes. Todos los derechos reservados.</span><span>Una página creada para acercarte a tus clientes.</span></div>
+  </footer>
+
+  <a class="floating-whatsapp" href="#contacto" aria-label="Hacer pedido por WhatsApp" title="Hacer pedido por WhatsApp">✆</a>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
